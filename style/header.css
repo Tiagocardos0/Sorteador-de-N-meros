@@ -2,10 +2,12 @@ header {
     & span {
         font: var(--overline);
         color: var(--content-secondary);
+        
     }
 
     & h1 {
         font: var(--display-medium);
         color: var(--content-primary);
+        margin-top: .75rem;
     }
 }
