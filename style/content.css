@@ -1,0 +1,58 @@
+.content {
+    display: flex;
+    flex-direction: column;
+     
+    & header {
+        & span {
+            font: var(--overline);
+            color: var(--content-secondary);
+        }
+
+        & h1 {
+            font: var(--display-medium);
+            color: var(--content-primary);
+        }
+
+    }
+
+    & .questions {
+        display: flex;
+        flex-direction: column;
+        gap: 2.1875rem;
+        margin-top: 2.375rem;
+        & span {
+            color: var(--content-brand);
+            font: var(--paragraph-medium);
+        }
+
+        & p {
+            color: var(--content-secondary);
+            font: var(--paragraph-small);
+        }
+
+        & img {
+            width: 1.5rem;
+            height: 1.5rem;
+            filter: invert(49%) sepia(14%) saturate(1565%) hue-rotate(228deg) brightness(97%) contrast(100%);
+        }
+
+    }
+
+    & .questions-one {
+        display: flex;
+
+        & img {
+            align-content: center;
+            margin-right: .5rem;
+        }
+    }
+
+    & .questions-two {
+        display: flex;
+
+        & img {
+            align-content: center;
+            margin-right: .5rem;
+        }
+    }
+}
