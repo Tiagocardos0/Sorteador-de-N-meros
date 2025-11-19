@@ -1,7 +1,7 @@
 header {
     & span {
         font: var(--overline);
-        color: var(--gradient-content);
+        color: var(--content-secondary);
     }
     & h1 {
         font: var(--display-medium);
