@@ -1,3 +1,18 @@
 body {
     background-color: var(--background-primary);
+
+    & .logo {
+        color: var(--content-primary);
+        font-family: var(--sora);
+        font-weight: 800;
+        font-size: 1.5rem;
+        line-height: 130%;
+        
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.6875rem;
+
+        margin-block: 2.96875rem;
+    }
 }
