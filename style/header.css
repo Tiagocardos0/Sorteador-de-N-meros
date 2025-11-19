@@ -1,0 +1,11 @@
+header {
+    & span {
+        font: var(--overline);
+        color: var(--gradient-content);
+    }
+    & h1 {
+        font: var(--display-medium);
+        color: var(--content-primary);
+    }
+
+}
