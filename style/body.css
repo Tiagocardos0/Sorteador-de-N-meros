@@ -17,4 +17,10 @@ body {
         gap: 0.6875rem;
         margin-bottom: 2.96875rem;
     }
+
+    & #resultado {
+        background-color: white;
+        width: fit-content;
+        height: fit-content;
+    }
 }

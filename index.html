@@ -9,10 +9,9 @@
     <title>Sorteador de Números</title>
     <link rel="stylesheet" href="style/style.css">
     <link href="https://fonts.googleapis.com/css2?family=Sora:wght@100..800&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap"
-        rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wght@8..144,100..1000&display=swap"
-        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wght@8..144,100..1000&display=swap" rel="stylesheet">
+    <script src="script.js" defer></script>
 </head>
 
 <body>
@@ -40,26 +39,26 @@
                 <div class="input-flex">
                     <div class="input">
                         <label for="number-one">NÚMEROS</label>
-                        <input type="text" id="number-one" class="input-style" required>
+                        <input type="text" id="number-one" class="input-style" maxlength="3" required>
                     </div>
                     <div class="input">
                         <label for="number-two">DE</label>
-                        <input type="text" id="number-two" class="input-style" required>
+                        <input type="text" id="number-two" class="input-style" maxlength="3" required>
                     </div>
                     <div class="input">
                         <label for="number-three">ATÉ</label>
-                        <input type="text" id="number-three" class="input-style" required>
+                        <input type="text" id="number-three" class="input-style" maxlength="3" required>
                     </div>
                 </div>
 
                 <label class="btn-dark-mode">
                     <div class="mode">
-                        <input type="checkbox" id="theme" value="no-repeat">
+                        <input type="checkbox" id="allow-repeat" value="no-repeat">
                         <span class="slider-mode"></span>
                     </div>
                     <span>Não repetir número</span>
                 </label>
-                <button>SORTEAR <img src="./assets/icons/arrow.svg" alt="arrow"></button>
+                <button id="sort-button">SORTEAR <img src="./assets/icons/arrow.svg" alt="arrow"></button>
             </form>
 
 
@@ -90,6 +89,7 @@
             </div>
         </div>
     </section>
+    <div id="result"></div>
 </body>
 
 </html>
