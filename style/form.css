@@ -39,7 +39,7 @@ label {
 form {
     display: flex;
     flex-direction: column;
-
+    width: fit-content;
     & button {
         color: var(--content-primary);
         background-color: var(--background-tertiary);
