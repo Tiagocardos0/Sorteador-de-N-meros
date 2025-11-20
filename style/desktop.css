@@ -1,0 +1,35 @@
+@media (width >= 75em) {
+    body .logo {
+        justify-content: start;
+        margin-left: 9rem;
+    }
+    .content {
+        display: grid;
+        grid-template-columns: repeat(2,31.75rem);
+        grid-template-rows: auto;
+        grid-template-areas: 
+        "header title-form";
+        place-content: center;
+        gap: 6.75rem;
+
+        & header {
+            height: min-content;
+            grid-area: header;
+
+            h1 {
+                font: var(--display-large);
+            }
+        }
+
+        & div .title-form {
+            grid-area: title-form;
+            margin-top: 2.125rem;
+            
+        }
+
+        & .questions {
+            grid-area: header;
+            margin-top: 13.125rem;
+        }
+    }
+}
