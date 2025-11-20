@@ -52,6 +52,7 @@ form {
         border-radius: .75rem;
         border: none;
         margin-top: 2.5rem;
+        cursor: pointer;
     }
 }
 

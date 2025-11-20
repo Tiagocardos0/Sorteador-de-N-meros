@@ -1,0 +1,63 @@
+.btn-dark-mode {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  gap: .5rem;
+  margin-top: 1.25rem;
+}
+
+.mode {
+  position: relative;
+  display: inline-block;
+  width: 3.5rem;
+  height: 2rem;
+}
+
+/* Esconde o checkbox */
+.mode input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+/* Estilo do fundo */
+.slider-mode {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #ccc;
+  transition: .3s;
+  border-radius: 2rem;
+}
+
+/* Botão redondo */
+.slider-mode::before {
+  position: absolute;
+  content: "";
+  height: 1.4rem;
+  width: 1.4rem;
+  left: 0.3rem;
+  bottom: 0.3rem;
+  background-color: white;
+  transition: .3s;
+  border-radius: 50%;
+}
+
+/* Quando marcado */
+input:checked+.slider-mode {
+  background: var(--gradient-background);
+}
+
+input:checked+.slider-mode::before {
+  transform: translateX(1.5rem);
+}
+
+label {
+    user-select: none;
+    width: fit-content;
+    font: var(--paragraph-small);
+    color: var(--content-primary);
+}
