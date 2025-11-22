@@ -43,5 +43,15 @@
         border: none;
         padding-block: 1rem;
         cursor: pointer;
+
+        & img {
+            display: inline-block;
+        }
+
+        &:hover {
+            img {
+                animation: spin 1s linear forwards;
+            }
+        }
     }
 }
