@@ -1,5 +1,4 @@
 .content {
- 
     & .questions {
         display: flex;
         flex-direction: column;

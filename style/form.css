@@ -40,6 +40,12 @@
     }
 }
 
+@property --angle {
+    syntax: "<angle>";
+    initial-value: 0deg;
+    inherits: false;
+}
+
 form {
     display: flex;
     flex-direction: column;
@@ -56,8 +62,27 @@ form {
         border: none;
         margin-top: 2.5rem;
         cursor: pointer;
+        border: 2px solid transparent;
+        
+        &:hover {
+            animation: button-animation 4.5s linear;
+            background:
+                linear-gradient(var(--background-primary), var(--background-primary)) padding-box,
+                conic-gradient(from var(--angle),
+                    #77C0AF 0%,
+                    #D1DC97 14.84%,
+                    #E9A9B3 32.15%,
+                    #D586E0 65.79%,
+                    #91A1FA 84.58%) border-box;
+                   
+            img {
+                animation: arrow 2s linear;
+            }
+        }
     }
 }
+
+
 
 input[type="text"] {
     color: var(--content-primary);
@@ -69,15 +94,15 @@ input[type="text"] {
     &:hover {
         border: 2px solid transparent;
         background:
-        linear-gradient(var(--background-primary), var(--background-primary)) padding-box,
-        var(--gradient-border) border-box;
+            linear-gradient(var(--background-primary), var(--background-primary)) padding-box,
+            var(--gradient-border) border-box;
     }
 
     &:focus {
         outline: none;
         border: 3px solid transparent;
         background:
-        linear-gradient(var(--background-primary), var(--background-primary)) padding-box,
-        var(--gradient-border) border-box;
-    }    
+            linear-gradient(var(--background-primary), var(--background-primary)) padding-box,
+            var(--gradient-border) border-box;
+    }
 }
