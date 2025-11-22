@@ -3,12 +3,22 @@
     height: 3.5rem;
     border-radius: .5rem;
     background-color: var(--background-secondary);
-    border: none;
 }
 
 .input {
     display: flex;
     flex-direction: column;
+    align-items: center;
+
+    & label {
+        color: var(--content-secondary);
+        font: var(--label-medium);
+        margin-bottom: .8rem;
+    }
+}
+
+.input:focus-within label {
+    color: var(--accent-pink);
 }
 
 .input-flex {
@@ -30,21 +40,14 @@
     }
 }
 
-label {
-    color: var(--content-secondary);
-    font: var(--label-medium);
-    text-align: center;
-}
-
 form {
     display: flex;
     flex-direction: column;
-    
+
     & button {
         color: var(--content-primary);
         background-color: var(--background-tertiary);
         font: var(--label-medium);
-
         display: inherit;
         justify-content: center;
         gap: .5rem;
@@ -56,8 +59,25 @@ form {
     }
 }
 
-input[type=text] {
+input[type="text"] {
     color: var(--content-primary);
     font: var(--display-small);
     text-align: center;
+    border: none;
+    border-radius: .5rem;
+
+    &:hover {
+        border: 2px solid transparent;
+        background:
+        linear-gradient(var(--background-primary), var(--background-primary)) padding-box,
+        var(--gradient-border) border-box;
+    }
+
+    &:focus {
+        outline: none;
+        border: 3px solid transparent;
+        background:
+        linear-gradient(var(--background-primary), var(--background-primary)) padding-box,
+        var(--gradient-border) border-box;
+    }    
 }
