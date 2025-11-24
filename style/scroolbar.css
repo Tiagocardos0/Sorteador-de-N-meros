@@ -1,0 +1,9 @@
+.result-numbers::-webkit-scrollbar {
+  width: 10px; 
+  height: 10px; 
+}
+
+.result-numbers::-webkit-scrollbar-thumb {
+  background: var(--content-brand);
+  border-radius: 6px;
+}
