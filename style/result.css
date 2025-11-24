@@ -40,16 +40,23 @@
         justify-content: center;
         gap: .5rem;
         border-radius: .5rem;
-        border: none;
+        border: 2px solid transparent;
         padding-block: 1rem;
         cursor: pointer;
 
-        & img {
-            display: inline-block;
-        }
-
         &:hover {
-            img {
+            animation: button-animation 4.5s linear;
+            background:
+                linear-gradient(var(--background-primary), var(--background-primary)) padding-box,
+                conic-gradient(from var(--angle),
+                    #77C0AF 0%,
+                    #D1DC97 14.84%,
+                    #E9A9B3 32.15%,
+                    #D586E0 65.79%,
+                    #91A1FA 84.58%) border-box;
+
+            & img {
+                display: inline-block;
                 animation: spin 1s linear forwards;
             }
         }
