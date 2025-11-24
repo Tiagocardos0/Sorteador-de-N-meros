@@ -59,11 +59,43 @@ sortButton.addEventListener('click', (e) => {
             <h2>RESULTADO DO SORTEIO</h2>
             <span>${drawCounter}ª resultado</span>
         </div>
-        <div class="result-numbers">${numbers.join(' ')}</div>
+        <div class="result-numbers"></div>
         <button id="reset-button">SORTEAR NOVAMENTE<img src="./assets/icons/play.svg" alt="play"></button>
     `
 
     formContainer.replaceWith(result);
+
+    const resultNumbers = document.querySelector('.result-numbers');
+
+    function showNumbersSequentially(numbers) {
+        if (!resultNumbers) return;
+
+        let index = 0;
+
+        function insertNext() {
+            if (index >= numbers.length) return;
+
+            const span = document.createElement('span');
+            span.textContent = numbers[index];
+            span.classList.add('animate')
+            resultNumbers.append(span);
+            resultNumbers.scrollTop = resultNumbers.scrollHeight;
+
+            index++;
+
+            // Quando a animação terminar, chama o próximo
+            span.addEventListener('animationend', () => {
+                span.style.color='white'
+                span.style.transition= '1s'
+                insertNext()
+            }, { once: true });
+        }
+
+        insertNext();
+    }
+
+    showNumbersSequentially(numbers);
+
 
     const resetButton = document.querySelector('#reset-button');
 
@@ -71,7 +103,7 @@ sortButton.addEventListener('click', (e) => {
     if (resetButton) {
         resetButton.addEventListener('click', () => {
             console.log('reset clicked' + drawCounter);
-            if(form) form.reset();
+            if (form) form.reset();
 
             inputs.forEach(input => input.value = '0');
 
